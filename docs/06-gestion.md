@@ -20,10 +20,12 @@ Columnas: Por hacer, En progreso (máximo 2 por persona), En revisión, Hecho. U
 
 ## Integrantes y aportes
 
-Llenar con lo que cada persona haga realmente; los commits y pull requests deben reflejarlo.
+Materia: Gestión de Proyecto de Software. Docente: Tania Zulema Verduzco Zepeda.
 
-- Arturo Flores Bustamante (23050242): tareas, pull requests
-- América Xiomy Bañuelos Hernández (23050267): tareas, pull requests
+El proyecto se desarrolló en una sola computadora y ambos participaron, por lo que el historial de Git no separa el trabajo de cada integrante.
+
+- Arturo Flores Bustamante (23050242): arquitectura y modelo de datos, implementación del código, configuración de Firebase, pruebas automatizadas y repositorio de GitHub.
+- América Xiomy Bañuelos Hernández (23050267): requerimientos y casos de uso, revisión del catálogo y precios, pruebas de aceptación y con personas usuarias, manual de usuario, informe y tablero Kanban.
 
 ## Uso de herramientas
 
