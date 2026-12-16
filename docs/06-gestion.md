@@ -1,32 +1,51 @@
-# Gestión del proyecto
+# NutriApp
 
-## Metodología: Kanban
+Aplicación web que genera un plan semanal de alimentación según los datos, objetivo, alergias y presupuesto de cada persona. Un asistente conversacional (NutrIA) hace las preguntas.
 
-Columnas: Por hacer, En progreso (máximo 2 por persona), En revisión, Hecho. Usar GitHub Projects y un issue por tarea.
+**Aplicación publicada:** https://nutriapp-uadeo.web.app
 
-## Tareas pendientes para el equipo
+> Proyecto académico. Los valores nutricionales y precios son aproximados. No sustituye a un profesional de la nutrición.
 
-- Verificar valores nutricionales y precios contra fuentes citadas
-- Ejecutar `npm run test:rules` y anotar resultados (CP-17 a CP-20)
-- Probar con usuarios reales y registrar observaciones
-- Ejecutar la lista de aceptación pendiente (`docs/05-pruebas.md`)
-- Agregar 2 recetas por tiempo de comida con sus pruebas
+## Funciones
 
-## Flujo con Git
+- Cálculo de IMC, gasto energético y macronutrientes.
+- Menú de 7 días con 4 tiempos de comida, excluyendo alérgenos.
+- Costo semanal y lista de compras.
+- Historial de planes por usuario.
 
-1. Rama por tarea: `feature/recetas`, `test/aceptacion`, `docs/fuentes`.
-2. Commits pequeños y descriptivos, cada quien con su propia cuenta.
-3. Pull request y revisión de otra persona antes de unir a `main`.
+## Tecnologías
 
-## Integrantes y aportes
+React, Vite, Firebase (Authentication, Firestore, Hosting) y Vitest.
 
-Materia: Gestión de Proyecto de Software. Docente: Tania Zulema Verduzco Zepeda.
+## Inicio rápido (modo demo, sin Firebase)
 
-El proyecto se desarrolló en una sola computadora y ambos participaron, por lo que el historial de Git no separa el trabajo de cada integrante.
+```bash
+npm install
+npm run dev
+```
 
-- Arturo Flores Bustamante (23050242): arquitectura y modelo de datos, implementación del código, configuración de Firebase, pruebas automatizadas y repositorio de GitHub.
-- América Xiomy Bañuelos Hernández (23050267): requerimientos y casos de uso, revisión del catálogo y precios, pruebas de aceptación y con personas usuarias, manual de usuario, informe y tablero Kanban.
+## Comandos
 
-## Uso de herramientas
+- `npm test`: pruebas unitarias y de flujo.
+- `npm run test:rules`: pruebas de reglas en el emulador (requiere Java).
+- `npm run build`: versión de producción.
 
-La versión inicial del código y la documentación se generó con apoyo de un asistente de IA (Claude) a partir de un prototipo anterior. Ajustar esta nota a las reglas de la materia.
+## Estructura
+
+```
+src/domain/      Cálculos, validación y generación del plan (sin interfaz)
+src/data/        Catálogo de ingredientes y recetas
+src/services/    Firebase y repositorio de datos
+src/components/  Pantallas
+tests/           Pruebas
+docs/            Documentación
+```
+
+## Documentación
+
+1. [Requerimientos](docs/01-requerimientos.md)
+2. [Arquitectura, UML y base de datos](docs/02-arquitectura.md)
+3. [Instalación](docs/03-instalacion.md)
+4. [Manual de usuario](docs/04-manual-usuario.md)
+5. [Plan de pruebas](docs/05-pruebas.md)
+6. [Gestión del proyecto](docs/06-gestion.md)
